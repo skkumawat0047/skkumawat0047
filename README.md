@@ -31,7 +31,7 @@
 | Project | Description | Tech Stack |
 |--------|-------------|------------|
 | 🧠 **[MindSaarthi – Smart Elder Care System](https://github.com/skkumawat0047/Mindsarthi)** | AI-powered elder care platform with medicine reminders, chatbot, SOS alerts, and real-time monitoring. | React.js · Node.js · MongoDB |
-| 📊 **[Insurance Price Prediction](https://github.com/skkumawat0047/Insurance-price-prediction)** | Machine learning model to predict insurance costs using customer data and data visualization. | Python · Pandas · Matplotlib |
+| 🎨 **[Sketchr – Collaborative Whiteboard](https://sketchr-xi.vercel.app/)** | Real-time collaborative whiteboard for seamless team brainstorming and live drawing with synchronized updates. | React.js · Node.js · Socket.io · Express.js · MongoDB |
 | 🛒 **[Grocery Shop Billing System](https://github.com/skkumawat0047/projectbill)** | Console-based billing system with product management, invoice generation, and file handling. | C++ · OOP · DSA |
 
 > 💡 *Click on any project name to view the source code on GitHub.*
