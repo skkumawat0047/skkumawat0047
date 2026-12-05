@@ -30,9 +30,10 @@
 
 | Project | Description | Tech Stack |
 |--------|-------------|------------|
-| 🧠 **[MindSaarthi – Smart Elder Care System](https://github.com/skkumawat0047/Mindsarthi)** | AI-powered elder care platform with medicine reminders, chatbot, SOS alerts, and real-time monitoring. | React.js · Node.js · MongoDB |
-| 🎨 **[Sketchr – Collaborative Whiteboard](https://sketchr-xi.vercel.app/)** | Real-time collaborative whiteboard for seamless team brainstorming and live drawing with synchronized updates. | React.js · Node.js · Socket.io · Express.js · MongoDB |
-| 🛒 **[Grocery Shop Billing System](https://github.com/skkumawat0047/projectbill)** | Console-based billing system with product management, invoice generation, and file handling. | C++ · OOP · DSA |
+| 🎨 **[Sketchr – Collaborative Whiteboard](https://sketchr-xi.vercel.app/)** | Real-time collaborative whiteboard for seamless team brainstorming and live drawing with synchronized updates, plus board management with templates, search, sharing, and file import. | React.js · Node.js · Socket.io · Express.js · MongoDB |
+| 💰 **[Insurance Price Prediction System](https://github.com/skkumawat0047/Insurance-price-prediction)** | ML-based system that predicts medical insurance costs from age, BMI, smoking status, and region. Includes EDA, feature engineering, and Linear Regression vs Random Forest comparison using RMSE and R² score. | Python · Pandas · NumPy · Matplotlib · Seaborn |
+| 🚗 **[Car Evaluation System](https://github.com/skkumawat0047/Car_Evalutaion)** | Multi-class classification project that predicts a car's evaluation (unacceptable, acceptable, good, very good) from buying price, maintenance cost, doors, seating capacity, luggage boot size, and safety level. | Python · Pandas · NumPy · Matplotlib · Seaborn · Machine Learning |
+| 🛒 **[Grocery Shop Billing System](https://github.com/skkumawat0047/projectbill)** | Console-based billing system with product management, invoice generation with tax and discount calculation, file handling, and strict input validation. | C++ · OOP · DSA |
 
 > 💡 *Click on any project name to view the source code on GitHub.*
 
